@@ -19,7 +19,7 @@ http://www.mulesoft.org/schema/mule/sap http://www.mulesoft.org/schema/mule/sap/
 		</sap:simple-connection-provider-connection>
 	</sap:sap-config>
 	
-	<sap:sap-config name="SAP_Config1" doc:name="SAP Config1" doc:id="162526fd-356a-4b115-b6c5-2af32aaaa233" >
+	<sap:sap-config name="SAP_Config_ZD10" doc:name="SAP Config1" doc:id="162526fd-356a-4b115-b6c5-2af32aaaa233" >
 		<sap:simple-connection-provider-connection
 			username="${sap1.username}"
 			password="${sap1.password}"
